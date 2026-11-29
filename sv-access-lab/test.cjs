@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {suite,assess}=require('./policy.js');
+const rows=suite();
+assert.equal(rows.length,96);
+assert.equal(rows.filter(r=>r.expected).length,14);
+assert.equal(rows.filter(r=>r.before!==r.expected).length,18);
+assert.ok(rows.every(r=>r.after===r.expected));
+const c={org:'Atlas',owner:'Atlas',role:'manager',action:'approve',active:true,self:false};
+assert.equal(assess(c).after,true);
+for(const patch of [{owner:'Rif'},{active:false},{self:true},{role:'reader'},{role:'unknown'},{action:'unknown'}])assert.equal(assess({...c,...patch}).after,false);
+console.log('96 cas vérifiés, 18 écarts initiaux, 0 après correction.');
