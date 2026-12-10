@@ -19,7 +19,7 @@
 @media(prefers-reduced-motion:reduce){.wing,.eye:before{animation:none}.eye:before{transform:none}}
 header.hero{position:relative;isolation:isolate;overflow:hidden;min-height:293px}.hero-copy{position:relative;z-index:1}.hero h1{font-size:clamp(2.15rem,8vw,5.5rem)}.mascots{z-index:-1}.mascots:after{background:linear-gradient(90deg,#190a10 0%,#190a10e8 36%,#190a1066 60%,transparent 79%)}
 @media(max-width:600px){header.hero{padding-top:clamp(150px,44vw,230px)}.mascots{bottom:auto;aspect-ratio:2.1}.mascots:after{background:linear-gradient(0deg,#190a10,transparent 60%)}}
- .music{margin-top:1rem;display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}.music button{font:inherit;color:#fff4f4;background:#451824;border:1px solid #b4576b;border-radius:.45rem;padding:.4rem .7rem;cursor:pointer}.music button:focus-visible{outline:2px solid white;outline-offset:4px}.music small{color:#ecd4d8}
+
 #project-dialog{box-sizing:border-box;width:min(1200px,100%);height:96dvh;max-width:100%;max-height:100%;padding:0;background:#211016;color:#fff4f4;border:1px solid #914150;border-radius:12px}#project-dialog[open]{display:flex;flex-direction:column}#project-dialog::backdrop{background:#10080bdd}.project-bar{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap;padding:.7rem}.project-bar form{margin:0}.project-bar button{font:inherit;color:inherit;background:#451824;border:1px solid #b4576b;border-radius:6px;padding:.4rem .65rem;cursor:pointer}#project-frame{width:100%;min-height:0;flex:1;border:0;background:#10080b}</style>
 <dialog id="portfolio-intro" aria-label="SOOVENSO introduction">
   <video id="intro-video" playsinline webkit-playsinline preload="metadata" aria-label="SOOVENSO · Le Parcours" data-src="./soovenso-parcours-cyber.mp4"></video>
@@ -38,7 +38,7 @@ header.hero{position:relative;isolation:isolate;overflow:hidden;min-height:293px
 main h1[tabindex="-1"]:focus{outline:none}
 </style>
 <main><nav class="svnav" aria-label="Portfolio navigation"><a href="#home">Home</a><a href="#soc">SOC & Blue Team</a><a href="#pentest">Penetration Testing & Security Assessment</a><a href="#infrastructure">Infrastructure</a><a href="#automation">AI Automation</a><a href="#web">Web & Digital Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<header class="hero" id="home"><div class="mascots" aria-hidden="true"><i class="wing left"></i><i class="wing right"></i><i class="eye first"></i><i class="eye second"></i></div><div class="hero-copy"><h1>SOOVENSO</h1><p>Khalid Aslaoui · Cybersecurity and AI automation</p><nav class="contacts" aria-label="Contact"><a href="mailto:khalidasslawi03@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/khalid-aslaoui-64b99a417">LinkedIn</a> · <a href="https://github.com/SOOvENSO">GitHub</a></nav><div class="music"><button id="audio-toggle" type="button">♪ Play music</button><small>SELL OUT · Basco</small><span id="audio-status" role="status"></span><audio id="portfolio-audio" preload="none" loop src="./basco-sell-out.m4a"></audio></div></div></header>
+<header class="hero" id="home"><div class="mascots" aria-hidden="true"><i class="wing left"></i><i class="wing right"></i><i class="eye first"></i><i class="eye second"></i></div><div class="hero-copy"><h1>SOOVENSO</h1><p>Khalid Aslaoui · Cybersecurity and AI automation</p><nav class="contacts" aria-label="Contact"><a href="mailto:khalidasslawi03@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/khalid-aslaoui-64b99a417">LinkedIn</a> · <a href="https://github.com/SOOvENSO">GitHub</a></nav></div></header>
 <section class="svpage" aria-labelledby="about" id="about-page"><h2 id="about">About</h2><p>I’m Khalid Aslaoui, an ISGI graduate in digital infrastructure, specializing in cybersecurity, based in Casablanca. I completed a two-month internship at Union IT Services and build hands-on projects in SOC investigations, blue-team monitoring, and workflow automation. I am currently seeking a cybersecurity internship to gain professional experience.</p></section>
 <section class="svpage" id="soc"><h2>SOC & Blue Team</h2><div class="cards"><article><h3>SV Sentinel</h3><p class="tools">Detection engineering · JavaScript</p><p>Synthetic ransomware early-warning scenarios, risk scoring and JSON incident export.</p><a data-project href="./sv-sentinel/">Open demo</a></article><article><h3>SV Fraud Response Lab</h3><p class="tools">HTML · CSS · JavaScript · JSON</p><p>Investigate a simulated supplier bank-details change, verify the request through a known channel, and decide whether to hold or approve the simulated transfer.</p><p>Two cases, an incident timeline, a defensive command guide, and a downloadable JSON report.</p><a data-project href="sv-fraud-response-lab/">Open the demo</a></article><article><h3>SV Decoy Monitor</h3><p class="tools">HTML · CSS · JavaScript · JSON</p><p><strong>Problem</strong> A security team needs to review interactions with a decoy resource.</p><p><strong>Result</strong> Simulates decoy access in the browser, flags it for review, and exports a JSON report.</p><p class="flow">Simulated access → Alert → Review → Export</p><a data-project href="./sv-decoy-monitor/">Open demo</a></article><article><h3>SV Defender</h3><p class="tools">Wazuh · pfSense · JavaScript</p><p><strong>Problem</strong> Firewall and endpoint records live in separate logs.</p><p><strong>Result</strong> Matches alerts with nearby firewall blocks by source IP and exports an investigation report.</p><p class="flow">Wazuh alert → pfSense block → Report</p><a data-project href="./sv-defender/">Open demo</a></article><article><h3>SV Investigation Console</h3><p class="tools">JavaScript · JSON · Markdown</p><p><strong>Problem</strong> Incident evidence needs a chronological record.</p><p><strong>Result</strong> Tested the workflow from importing a simulated SSH log to selecting evidence and exporting a report.</p><p class="flow">Import → Select evidence → Export</p><a data-project href="./sv-investigation-console/">Open demo</a></article><article><h3>SV SOC Triage</h3><p class="tools">Wazuh · pfSense · JavaScript</p><p><strong>Problem</strong> Manually matching alerts and firewall logs takes time.</p><p><strong>Result</strong> Flags candidate matches for analyst review directly in the browser.</p><p class="flow">Alert + firewall event → Review</p><a target="_blank" rel="noopener" href="https://github.com/SOOvENSO/sv-soc-triage">View repository</a></article><article><h3>SV Git Detective</h3><p>Git · Repository forensics</p><p>Investigate four commits to discover when a fictional test key entered a project and when it disappeared from the working tree.</p><a data-project href="sv-git-detective/">Open the investigation</a></article></div></section><section class="svpage" id="pentest"><h2>Penetration Testing & Security Assessment</h2><div class="cards"><article><h3>SV Exposure Atlas</h3><p>OSINT · Scope validation</p><p>Weigh nine fictional records, resolve conflicting ownership claims and export an evidence note.</p><a data-project href="./sv-exposure-atlas/">Open the evidence desk</a></article><article><h3>SV Access Lab</h3><p>Access control · Audit · JavaScript</p><p>Compare two invoice authorization policies across 96 fictional cases. Inspect each decision, review the differences and export the audit evidence.</p><a data-project href="./sv-access-lab/">Open the access lab</a></article></div></section><section class="svpage" id="infrastructure"><h2>Infrastructure</h2><div class="cards"><article><h3>Active Directory Security Lab</h3><p class="tools">AD DS · DNS · PowerShell · Python</p><p><strong>Problem</strong> A small network needs centralized account management and visibility into failed logons.</p><p><strong>Result</strong> Documented the lab architecture, scripted account setup, and tested the log analyzer on sample data.</p><p class="flow">AD account setup → Event 4625 → Analysis</p><a target="_blank" rel="noopener" href="https://github.com/SOOvENSO/sv-ad-security-lab">View repository</a></article></div></section><section class="svpage" id="automation"><h2>AI Automation</h2><div class="cards"><article><h3>Dar Zitoune</h3><p class="tools">HTML · CSS · JavaScript</p><p><strong>Problem</strong> Restaurant staff receive repetitive questions in French and Darija.</p><p><strong>Result</strong> The browser demo answers menu and opening-time questions and queues requests that need staff review.</p><p class="flow">Question → Answer or staff queue</p><a target="_blank" rel="noopener" href="https://github.com/SOOvENSO/dar-zitoune-assistant">View repository</a></article><article><h3>Make + Gemini Reply Assistant</h3><p class="tools">Make · Gemini · Google Sheets</p><p><strong>Problem</strong> Drafting routine customer responses takes time.</p><p><strong>Result</strong> Returned a draft to Sheets in one end-to-end prototype test. Known issues are documented.</p><p class="flow">Sheets → Gemini → Human review</p><a target="_blank" rel="noopener" href="https://github.com/SOOvENSO/make-gemini-reply-assistant">View repository</a></article></div></section>
 <section class="svpage" id="web"><h2>Web & Digital Products</h2><div class="cards"><article><h3>APEXVOLTX</h3><p class="tools">HTML · CSS · JavaScript · PayPal · Cloudflare Pages · GitHub</p><p><strong>Project</strong> Cybersecurity services and online training platform with a course catalog and hosted payment integration.</p><p><strong>Status</strong> Live website; additional course products and checkout workflows are under development.</p><a href="https://apexvoltx.pages.dev/" target="_blank" rel="noopener noreferrer">Visit APEXVOLTX</a> · <a href="https://apexvoltx.pages.dev/academy" target="_blank" rel="noopener noreferrer">Explore Academy</a></article></div></section><section class="svpage about-extra"><h2>Skills</h2><ul><li>SOC and networking · Wazuh, pfSense, Linux</li><li>Infrastructure and scripting · Active Directory, DNS, PowerShell, Python</li><li>Automation · Make, Gemini, Google Sheets</li></ul></section>
@@ -58,12 +58,9 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   });
 }
 </script>
-<dialog id="project-dialog" aria-labelledby="project-title"><div class="project-bar"><strong id="project-title"></strong><button type="button" id="project-music"></button><small id="project-audio-status" role="status"></small><form method="dialog"><button autofocus>Back to portfolio</button></form></div><iframe id="project-frame" title="Project demo"></iframe></dialog>
+<dialog id="project-dialog" aria-labelledby="project-title"><div class="project-bar"><strong id="project-title"></strong><form method="dialog"><button autofocus>Back to portfolio</button></form></div><iframe id="project-frame" title="Project demo"></iframe></dialog>
 <script>
 (() => {
-  const audio = document.getElementById('portfolio-audio');
-  const buttons = [document.getElementById('audio-toggle'), document.getElementById('project-music')];
-  const statuses = [document.getElementById('audio-status'), document.getElementById('project-audio-status')];
   const dialog = document.getElementById('project-dialog');
   const frame = document.getElementById('project-frame');
   const intro = document.getElementById('portfolio-intro');
@@ -123,56 +120,15 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const heading = document.querySelector('main h1');
     heading?.setAttribute('tabindex', '-1');
     heading?.focus({preventScroll:true});
-    resumeMusic();
   });
-  let wantsMusic = true;
-  audio.volume = 1;
-
-  function sync() {
-    for (const button of buttons) button.textContent = audio.paused ? '♪ Play music' : '❚❚ Pause music';
-  }
-
-  function showStatus(message) {
-    for (const status of statuses) status.textContent = message;
-  }
-
-  function resumeMusic() {
-    if (intro.hasAttribute('open') || !wantsMusic || !audio.paused) return;
-    audio.play().then(() => showStatus('')).catch(error => {
-      if (!wantsMusic || error.name === 'AbortError') return;
-      showStatus(error.name === 'NotAllowedError' ? 'Tap Play music to enable sound.' : 'Music unavailable.');
-    }).finally(sync);
-  }
-
-  for (const button of buttons) {
-    button.addEventListener('click', () => {
-      wantsMusic = audio.paused;
-      if (wantsMusic) resumeMusic();
-      else {
-        audio.pause();
-        showStatus('');
-      }
-    });
-  }
-  audio.addEventListener('play', sync);
-  audio.addEventListener('pause', sync);
-  audio.addEventListener('error', () => showStatus('Music unavailable.'));
-  sync();
   startIntro();
   if (intro.hasAttribute('open')) armIntroTimeout();
-  else resumeMusic();
-
-  document.addEventListener('click', event => {
-    if (buttons.some(button => button.contains(event.target))) return;
-    resumeMusic();
-  }, {capture: true, once: true});
 
   if (typeof dialog.showModal !== 'function') return;
   for (const link of document.querySelectorAll('[data-project]')) {
     link.addEventListener('click', event => {
       if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      resumeMusic();
       const title = link.closest('article').querySelector('h3').textContent;
       document.getElementById('project-title').textContent = title;
       frame.title = title;
@@ -180,8 +136,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       frame.src = link.href;
     });
   }
-  frame.addEventListener('load', () => { if (dialog.open) resumeMusic(); });
-  dialog.addEventListener('close', () => { frame.removeAttribute('src'); resumeMusic(); });
+  dialog.addEventListener('close', () => { frame.removeAttribute('src'); });
 })();
 </script>
 <script src="./portfolio-analytics.js"></script>
